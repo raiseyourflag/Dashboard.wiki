@@ -6,7 +6,7 @@ This is a step-by-step guide for creating a company page through the [Raise Your
 + Create Occupation - Follow  [Occupation section](#occupation-section) to create 4 Occupations for a Career Path. All the copy should be approved by Ryan at this point.
 + Create Career Path - Follow [Career Path section](#career-path) to create a Career Path for the company page. All the copy should be approved by Ryan at this point.
 
-## Creating an Occupation(#occupation-section)
+## [Creating an Occupation](#occupation-section)
 
 After filling out the content in the spreadsheet and getting it approved proceed to create a new occupation through the dashboard. Here are a few requirements: 
 
@@ -16,7 +16,7 @@ After filling out the content in the spreadsheet and getting it approved proceed
 + Requirements are your Need to have's/Nice to have's. If you select the checkbox for Required, it will show up in Need to have's, if not it will show up in Nice to Have's. If you need to create a new one, have the title and the url ready and approved and create it in the Requirements section on the Dashboard.
 + Skills are required and you should be choosing 5 of them for an Occupation. 
 
-## Creating a Career Path(#career-path) 
+## [Creating a Career Path](#career-path) 
 
 After filling out the content in the spreadsheet and getting it approved proceed to create a new career path through the dashboard. Here are the steps: 
 
